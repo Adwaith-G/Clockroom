@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clockroom – alarm clock with a private vault</title>
+<meta name="description" content="A working alarm clock for Android with an encrypted, offline vault behind it for photos, files, notes and passwords. By Outwit Studios.">
+<meta name="theme-color" content="#0d0d0f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clockroom – alarm clock with a private vault">
+<meta property="og:description" content="A working alarm clock with an encrypted, offline vault behind it.">
+<meta property="og:image" content="assets/feature.png">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="36" height="36">Clockroom</a>
+  <nav aria-label="Main"><a href="#vault">Vault</a><a href="#questions">Questions</a><a href="privacy.html">Privacy</a></nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <h1>An alarm clock with a private room.</h1>
+      <p class="lead">Clockroom wakes you up like any alarm clock. Behind it is a vault that keeps your photos, files, notes and passwords encrypted on your own phone.</p>
+      <!-- When the app is public on Google Play, replace the span below with:
+           <a class="button" href="https://play.google.com/store/apps/details?id=com.outwitstudios.clockroom">Get it on Google Play</a> -->
+      <span class="button soon">Coming soon on Google Play</span>
+      <p class="small">Free. No ads, no account, no internet permission. English and Malayalam.</p>
+    </div>
+    <img class="shot" src="assets/clock.png" alt="The alarm list with an analog clock" width="324" height="720">
+  </section>
+
+  <section>
+    <h2>The way in</h2>
+    <div class="way">
+      <img class="shot" src="assets/new-alarm.png" alt="Picking a time for a new alarm" width="270" height="600" loading="lazy">
+      <div>
+        <p>On first start you choose a PIN or password, and an opening time that only you know. From then on the app opens as an alarm clock.</p>
+        <p>To reach the vault, add an alarm, pick your opening time, then <strong>press and hold Save</strong>. Your PIN is asked next. An ordinary tap simply sets the alarm.</p>
+        <p>Forgot the time? Help in the alarm clock leads to the PIN too. The time keeps the vault out of sight. What protects it is your PIN and the encryption.</p>
+      </div>
+      <img class="shot" src="assets/pin.png" alt="The PIN screen" width="270" height="600" loading="lazy">
+    </div>
+  </section>
+
+  <section id="vault">
+    <h2>In the vault</h2>
+    <div class="pairs">
+      <div><h3>Photos, videos and files</h3><p>Import them, or take photos, videos and voice recordings straight into the vault. Look at them without taking them out.</p></div>
+      <div><h3>Notes and passwords</h3><p>Checklists, a password generator, and copied passwords that are cleared after a short time.</p></div>
+      <div><h3>More than one vault</h3><p>Up to five, each with its own PIN, and a decoy vault if you want one.</p></div>
+      <div><h3>Backup and recovery</h3><p>Encrypted backups you can restore on another phone, and a recovery key in case you forget the PIN. Always free.</p></div>
+      <div><h3>Known encryption</h3><p>AES-256-GCM for files, SQLCipher for the database, Argon2id for your PIN. The PIN itself is never stored.</p></div>
+      <div><h3>Locks by itself</h3><p>When you leave the app or the screen turns off. Wrong tries bring longer and longer waits, but never erase anything.</p></div>
+    </div>
+  </section>
+
+  <section id="questions">
+    <h2>Good to know</h2>
+    <details><summary>I lost my PIN. Can you open my vault?</summary><p>No. We have no copy and no other way in. Without the PIN, the recovery key or a backup, the files are gone. Make a backup and keep it away from the phone.</p></details>
+    <details><summary>Can someone find out that there is a vault?</summary><p>Yes, if they look for it. This page, the store page and Help in the app say so, and the phone's settings show the size and permissions of the app. The clock helps against curious looks, not against a search.</p></details>
+    <details><summary>What can it not protect against?</summary><p>Harmful software that controls the phone, someone who knows your PIN, or someone watching the screen. No independent body has checked the app.</p></details>
+    <details><summary>Does uninstalling delete my files?</summary><p>Yes, everything in the vault. Export your files or make a backup first.</p></details>
+  </section>
+
+  <section lang="ml">
+    <h2>മലയാളത്തിൽ</h2>
+    <p>Clockroom ശരിക്കും പ്രവർത്തിക്കുന്ന ഒരു അലാറം ക്ലോക്കാണ്. അതിന് പിന്നിൽ ഫോട്ടോകളും ഫയലുകളും കുറിപ്പുകളും പാസ്‌വേഡുകളും എൻക്രിപ്റ്റ് ചെയ്ത് ഫോണിൽ തന്നെ സൂക്ഷിക്കുന്ന ഒരു വോൾട്ടുണ്ട്.</p>
+    <p>വോൾട്ട് തുറക്കാൻ: പുതിയ അലാറം ചേർത്ത്, നിങ്ങൾ തിരഞ്ഞെടുത്ത സമയം വെച്ച്, "സൂക്ഷിക്കുക" അമർത്തിപ്പിടിക്കുക. പിന്നെ പിൻ നൽകുക. പിൻ, റിക്കവറി കീ, ബാക്കപ്പ് എന്നിവയെല്ലാം നഷ്ടപ്പെട്ടാൽ ഫയലുകൾ തിരികെ കിട്ടില്ല.</p>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/outwit-studios.jpg" alt="Outwit Studios" width="280" height="140" loading="lazy">
+  <p><a href="privacy.html">Privacy policy</a> <a href="mailto:adwaithgconnect@gmail.com?subject=Clockroom">Contact</a></p>
+</footer>
+</body>
+</html>
